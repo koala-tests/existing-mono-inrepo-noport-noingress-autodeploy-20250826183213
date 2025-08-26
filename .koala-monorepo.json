@@ -1,0 +1,10 @@
+{
+  "services": [
+    {
+      "name": "existing-mono-inrepo-noport-noingress-autodeploy-20250826183213",
+      "path": "services/existing-mono-inrepo-noport-noingress-autodeploy-20250826183213",
+      "deploymentRepo": "",
+      "deploymentFolderPath": ""
+    }
+  ]
+}
